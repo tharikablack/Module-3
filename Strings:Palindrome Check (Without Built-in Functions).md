@@ -12,9 +12,39 @@ To write a Python program to check whether the string `"google"` is a **palindro
 4. Execute the program.
 
 ## 🧾 Program
+string = "google"
+reverse = ""
 
-Add code here
+for i in string:
+    reverse = i + reverse
+
+if string == reverse:
+    print("Palindrome")
+else:
+    print("Not a Palindrome")
+
 
 ## Output
-
+Not a Palindrome
 ## Result
+## **Ex: Strings – Palindrome Check in Python (Without Built-in Functions)**
+
+### **Aim**
+
+To write a Python program to check whether the string `"google"` is a palindrome or not, without using built-in palindrome checking functions.
+
+### **Program**
+
+```
+string = "google"reverse = ""for i in string:    reverse = i + reverseif string == reverse:    print("Palindrome")else:    print("Not a Palindrome")
+```
+
+### **Output**
+
+```
+Not a Palindrome
+```
+
+### **Result**
+
+Thus, the Python program to check whether the string "google" is a palindrome without using built-in palindrome checking functions was executed successfully, and the expected output was obtained.
